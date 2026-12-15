@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "seed": 2027,
+  "cutoff": 0.5,
+  "iterations": 60,
+  "leaves": [
+    7,
+    15
+  ],
+  "runtime": {
+    "threads": 2
+  }
+}
